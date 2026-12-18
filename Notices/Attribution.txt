@@ -1,0 +1,29 @@
+SubLens third-party components
+
+Sdcb.SimdPaddleOCR 3.0.0, Sdcb.SimdPaddleOCR.ModelProvider and Sdcb.SimdPaddleOCR.Models packages
+Copyright their respective contributors. Licensed under the Apache License, Version 2.0.
+https://github.com/sdcb/SimdPaddleOCR
+https://github.com/sdcb/SimdPaddleOCR.Models
+
+PP-OCRv6 small and PP-OCRv5 script models and dictionaries
+PaddlePaddle and PaddleOCR contributors. Licensed under the Apache License, Version 2.0.
+https://github.com/PaddlePaddle/PaddleOCR
+https://huggingface.co/PaddlePaddle
+The project references the distributed NuGet packages. Model files are used without modification.
+See Apache-2.0.txt for the license text.
+
+.NET 10 runtime and Windows Desktop runtime
+Copyright (c) .NET Foundation and Contributors.
+See the included .NET license and third-party notices.
+
+Vortice.Windows 3.9.0 and Vortice.Mathematics 2.1.0
+Copyright (c) Amer Koleci and contributors. See the accompanying MIT licenses.
+
+SharpGen.Runtime and SharpGen.Runtime.COM 2.4.2-beta
+See SharpGenTools-LICENSE.txt for the MIT license and copyright.
+
+Windows SDK for .NET projections, Microsoft Corporation
+https://aka.ms/WinSDKLicenseURL
+C#/WinRT, Microsoft Corporation. See CsWinRT-LICENSE.txt.
+
+Ollama and the user's installed language model are separate local dependencies. Neither is included with SubLens.

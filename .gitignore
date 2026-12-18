@@ -1,0 +1,12 @@
+**/bin/
+**/obj/
+.vs/
+dist/
+*.user
+*.suo
+*.pdb
+*.exe
+*.zip
+/*.png
+/*.mp4
+.env*

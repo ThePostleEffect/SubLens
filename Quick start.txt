@@ -1,0 +1,31 @@
+SubLens 1.2  |  Xemory Systems
+Live subtitle translation for Windows 11 x64
+
+First time
+1. Install Ollama from https://ollama.com/download/windows and start it.
+2. If you don't have a local Qwen3 model, open a terminal and run
+   ollama pull qwen3:4b
+3. Open SubLens.exe. Wait for “On this PC” before starting your first session. The Windows build includes the OCR models and .NET runtime. Ollama and its model are separate.
+
+Watch a movie
+• Turn on subtitles in your player. Choose a language in Translate to. Leave the source on Auto-detect and text size on Auto to follow the original lettering.
+• Click Select subtitle area. Drag across the full width of the longest subtitle you expect, with the center of your selection over the player. The dotted outline adds space for a second line. Release to start. Esc or right-click cancels selection.
+• The guides vanish. SubLens estimates the picture under the old letters and draws translated words in their place. You can click through the text to the player.
+• Press Ctrl + Alt + S or restore SubLens from the taskbar to pause. Use Resume translation for the same spot. Choose New area if you move or resize the player. Close SubLens to quit.
+
+Record or share the translation
+• In OBS Studio, add or select Display Capture for the monitor showing the movie. Verify that the translation appears in the OBS preview. Keep the preview away from the selected subtitle area.
+• For a video call, share the entire screen containing the player. A single browser tab or just the player window omits the separate translation layer.
+• Everyone can see the rest of the shared display too. Move private windows and notifications out of view. If you share only a portion, include the entire subtitle area.
+• Select the original movie in SubLens. Avoid selecting an OBS preview or a mirrored screen share. Both OCR and background repair use the original window. The overlay stays visible to display capture.
+
+If subtitles are missing
+• The player must render visible text in its window. Try a local file with clear, outlined text in a windowed or borderless player. Protected playback may block capture. Some players draw their captions in a separate window that SubLens cannot read.
+• Choose the source language manually if detection is inaccurate. Keep player controls and watermarks out of the dotted area.
+• Leave the player in the same place and visible. Windows may outline the captured window. If the shortcut is busy, restore SubLens from the taskbar.
+• Very short lines may pass before translation finishes. Unusual fonts, low contrast and fast movement can leave artifacts. This is a live approximation. It does not modify your movie, translate audio or extract hidden subtitle tracks.
+
+What stays local
+Windows provides a frame from the selected window. SubLens copies only the part inside the dotted area for processing. A recent clear frame can help reconstruct matching areas for up to six seconds. The program sends recognized text to local Ollama at 127.0.0.1:11434. It keeps a small in-memory translation cache and writes no screenshots or transcripts. Your language and size preferences are stored in %LOCALAPPDATA%\SubLens\settings.json.
+
+SubLens is MIT licensed. See LICENSE and Notices for included components.
